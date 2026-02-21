@@ -18,7 +18,6 @@ if not API_KEY:
 # Configure Gemini
 genai.configure(api_key=API_KEY)
 
-# ✅ Correct latest model (important fix)
 model = genai.GenerativeModel("models/gemini-2.5-flash")# =====================================================
 # PAGE SETTINGS
 # =====================================================
@@ -149,22 +148,23 @@ if user_input:
 # SIDEBAR OPTIONS
 # =====================================================
 
-st.sidebar.title("⚙️ Options")
+#st.sidebar.title("⚙️ Options")
 
-if st.sidebar.button("Clear Conversation"):
-    st.session_state.chat_history = []
-    st.rerun()
+#if st.sidebar.button("Clear Conversation"):
+    #st.session_state.chat_history = []
+    #st.rerun()
 
-st.sidebar.markdown("---")
-st.sidebar.info(
-"""
-Mental Health Support Bot
+#st.sidebar.markdown("---")
+#st.sidebar.info(
+#"""
+#Mental Health Support Bot
 
-✔ Gemini API integration  
-✔ Multi-turn memory  
-✔ Prompt engineering  
-✔ Safety guardrails  
-✔ Production UI  
-✔ AWS deployable
-"""
-)
+#✔ Gemini API integration  
+#✔ Multi-turn memory  
+#✔ Prompt engineering  
+#✔ Safety guardrails  
+#✔ Production UI  
+#✔ AWS deployable
+#"""
+
+#)
